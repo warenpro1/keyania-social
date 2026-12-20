@@ -1,0 +1,24 @@
+name: Maintien actif
+
+# GitHub desactive les taches planifiees apres 60 jours sans activite
+# sur le depot. Ce workflow les reactive deux fois par mois, sans
+# ajouter de commit inutile.
+
+on:
+  schedule:
+    - cron: "17 3 2,17 * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  reactiver:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reactiver le workflow de publication
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api -X PUT "repos/${{ github.repository }}/actions/workflows/publier.yml/enable" \
+            && echo "Workflow de publication actif."

@@ -1,0 +1,53 @@
+name: Publier Keyania
+
+on:
+  schedule:
+    # Toutes les 15 minutes. Les posts Facebook sont de toute facon confies
+    # a Meta a l'avance : seul Instagram depend de ce passage.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      simulation:
+        description: "Simulation (aucune publication reelle)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: publication-keyania
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet requests
+
+      - name: Publier les contenus dus
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/media
+          DRY_RUN: ${{ inputs.simulation }}
+        run: python publish.py
+
+      - name: Enregistrer le registre et le journal
+        run: |
+          if [ -n "$(git status --porcelain state/)" ]; then
+            git config user.name  "Publication Keyania"
+            git config user.email "actions@github.com"
+            git add state/
+            git commit -m "Publication : mise a jour du registre"
+            git push
+          else
+            echo "Aucun changement a enregistrer."
+          fi
