@@ -1,0 +1,22 @@
+
+## 2026-12-20 20:42 (Paris)
+- Facebook `20261221-0900-post11` programme — en attente chez Meta pour le 21/12/2026 a 09:00
+- Facebook `20261221-1900-post01` programme — en attente chez Meta pour le 21/12/2026 a 19:00
+- Facebook `20261222-0900-post12` programme — en attente chez Meta pour le 22/12/2026 a 09:00
+- Facebook `20261222-1900-post02` programme — en attente chez Meta pour le 22/12/2026 a 19:00
+- Facebook `20261223-0900-post13` programme — en attente chez Meta pour le 23/12/2026 a 09:00
+- Facebook `20261223-1900-post03` programme — en attente chez Meta pour le 23/12/2026 a 19:00
+- Facebook `20261224-0900-post14` programme — en attente chez Meta pour le 24/12/2026 a 09:00
+- Facebook `20261224-1900-post04` programme — en attente chez Meta pour le 24/12/2026 a 19:00
+- Facebook `20261225-0900-post15` programme — en attente chez Meta pour le 25/12/2026 a 09:00
+- Facebook `20261225-1900-post05` programme — en attente chez Meta pour le 25/12/2026 a 19:00
+- Facebook `20261226-0900-post16` programme — en attente chez Meta pour le 26/12/2026 a 09:00
+- Facebook `20261226-1900-post06` programme — en attente chez Meta pour le 26/12/2026 a 19:00
+- Facebook `20261227-0900-post17` programme — en attente chez Meta pour le 27/12/2026 a 09:00
+- Facebook `20261227-1900-post07` programme — en attente chez Meta pour le 27/12/2026 a 19:00
+- Facebook `20261228-0900-post18` programme — en attente chez Meta pour le 28/12/2026 a 09:00
+- Facebook `20261228-1900-post08` programme — en attente chez Meta pour le 28/12/2026 a 19:00
+- Facebook `20261229-0900-post19` programme — en attente chez Meta pour le 29/12/2026 a 09:00
+- Facebook `20261229-1900-post09` programme — en attente chez Meta pour le 29/12/2026 a 19:00
+- Facebook `20261230-0900-post20` programme — en attente chez Meta pour le 30/12/2026 a 09:00
+- Facebook `20261230-1900-post10` programme — en attente chez Meta pour le 30/12/2026 a 19:00
