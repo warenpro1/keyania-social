@@ -20,3 +20,6 @@
 - Facebook `20261229-1900-post09` programme — en attente chez Meta pour le 29/12/2026 a 19:00
 - Facebook `20261230-0900-post20` programme — en attente chez Meta pour le 30/12/2026 a 09:00
 - Facebook `20261230-1900-post10` programme — en attente chez Meta pour le 30/12/2026 a 19:00
+
+## 2026-12-21 09:27 (Paris)
+- Instagram `20261221-0900-post11` publie — https://www.instagram.com/p/DhNDGG6kYL0/

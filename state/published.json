@@ -138,5 +138,12 @@
     "scheduled_at": "2026-12-30T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 30/12/2026 a 19:00",
     "at": "2026-12-20T20:42:03.261829+01:00"
+  },
+  "20261221-0900-post11::instagram": {
+    "status": "published",
+    "post_id": "18121889116838307",
+    "scheduled_at": "2026-12-21T09:00:00+01:00",
+    "verified": "https://www.instagram.com/p/DhNDGG6kYL0/",
+    "at": "2026-12-21T09:27:31.332253+01:00"
   }
 }
