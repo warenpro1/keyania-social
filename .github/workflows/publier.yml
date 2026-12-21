@@ -1,10 +1,14 @@
 name: Publier Keyania
 
 on:
-  schedule:
-    # Toutes les 15 minutes. Les posts Facebook sont de toute facon confies
-    # a Meta a l'avance : seul Instagram depend de ce passage.
-    - cron: "*/15 * * * *"
+  # EN PAUSE depuis le 21/12/2026 : migration vers le nouveau compte Meta
+  # (nouvelle Page + nouvelle app developpeur). Sans cette pause, chaque
+  # passage echoue avec l'ancien acces et un post est abandonne au bout de
+  # 3 echecs. Retirer les commentaires des deux lignes ci-dessous pour
+  # relancer la publication automatique.
+  #
+  # schedule:
+  #   - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       simulation:
