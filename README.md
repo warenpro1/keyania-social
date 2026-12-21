@@ -32,7 +32,11 @@ ce qui est du.
 ### 3. Fabriquer le jeton permanent
 1. Ouvrir le **Graph API Explorer**, choisir l'app, demander les
    permissions : `pages_show_list`, `pages_manage_posts`,
-   `pages_read_engagement`, `instagram_basic`, `instagram_content_publish`.
+   `pages_read_engagement`, `instagram_basic`, `instagram_content_publish`,
+   `instagram_manage_insights`, `read_insights`.
+   Les deux dernieres ne servent pas a publier : elles servent au rapport
+   quotidien (portee, abonnes). Sans elles, la publication marche mais le
+   rapport revient vide.
 2. Generer un jeton utilisateur, puis l'echanger contre un jeton longue duree :
    `GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=LE_JETON`
 3. Recuperer le jeton de la Page : `GET /me/accounts?access_token=LE_JETON_LONGUE_DUREE`
@@ -53,6 +57,39 @@ ce qui est du.
    - `IG_USER_ID` — l'identifiant du compte Instagram professionnel
 4. Onglet **Actions** → *Publier Keyania* → **Run workflow** avec
    *Simulation* coche, pour verifier que tout repond sans rien publier.
+
+## Changer de compte Meta
+
+Le jeton est lie a la fois a une **Page**, a une **app developpeur** et au
+**profil Facebook** qui l'a genere. Changer l'un des trois oblige a refaire
+l'etape 3. Deux pieges, tous les deux silencieux :
+
+**Un compte Instagram ne peut etre relie qu'a une seule Page a la fois.**
+Si la Page change et que l'Instagram reste le meme, il faut le detacher de
+l'ancienne Page et le rattacher a la nouvelle, sinon
+`GET /ID_DE_LA_PAGE?fields=instagram_business_account` ne renvoie rien et
+la publication Instagram s'arrete sans message clair.
+
+**Les posts Facebook deja confies a Meta restent sur l'ancienne Page.**
+Ils sont deposes a l'avance, parfois des jours avant : changer `FB_PAGE_ID`
+ne les deplace pas. Il faut les supprimer sur l'ancienne Page (Meta Business
+Suite → Planificateur) et vider leurs entrees `::facebook` de
+`state/published.json` pour que le programme les redepose sur la nouvelle.
+
+Ordre a respecter, pour ne rien abandonner en route :
+
+1. Mettre `publier.yml` en pause (commenter les deux lignes `schedule:` /
+   `cron:`). Sinon chaque passage echoue avec l'ancien acces, et un contenu
+   est abandonne definitivement au bout de 3 echecs, soit 45 minutes.
+2. Cote Meta : nouvelle app, Instagram rattache a la nouvelle Page, nouveau
+   jeton de Page permanent (etape 3 ci-dessus).
+3. Remplacer les trois secrets GitHub.
+4. Lancer *Publier Keyania* en **Simulation** : le programme verifie les
+   trois valeurs sans rien publier.
+5. Vider les entrees `::facebook` encore en `scheduled` de
+   `state/published.json`, puis relancer sans simulation pour que les posts
+   se redeposent sur la nouvelle Page.
+6. Retirer la pause de `publier.yml`.
 
 ## Usage au quotidien
 
