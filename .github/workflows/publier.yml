@@ -1,14 +1,10 @@
 name: Publier Keyania
 
 on:
-  # EN PAUSE depuis le 21/12/2026 : migration vers le nouveau compte Meta
-  # (nouvelle Page + nouvelle app developpeur). Sans cette pause, chaque
-  # passage echoue avec l'ancien acces et un post est abandonne au bout de
-  # 3 echecs. Retirer les commentaires des deux lignes ci-dessous pour
-  # relancer la publication automatique.
-  #
-  # schedule:
-  #   - cron: "*/15 * * * *"
+  schedule:
+    # Toutes les 15 minutes. Seul Instagram depend de ce passage : la
+    # publication Facebook a ete retiree du calendrier le 21/12/2026.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       simulation:
