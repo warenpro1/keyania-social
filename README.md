@@ -99,7 +99,7 @@ Deposer les fichiers dans `media/`, ajouter une entree dans
 | Champ | Role |
 |---|---|
 | `id` | Identifiant unique. C'est lui qui empeche les doublons. |
-| `targets` | `["instagram"]`, `["facebook"]` ou les deux. Depuis le 21/12/2026, Keyania ne publie plus que sur Instagram : la Page Facebook est conservee car l'API Instagram exige un rattachement a une Page, mais elle ne recoit plus de publications. |
+| `targets` | `["instagram"]`, `["facebook"]` ou les deux. Keyania publie sur les deux : Instagram en direct, Facebook en programmation native chez Meta. |
 | `type` | `image`, `carousel`, `reel`, `story` ou `text`. |
 | `media` | Noms des fichiers places dans `media/`. |
 | `caption` | La legende, reprise telle quelle, jamais modifiee. |

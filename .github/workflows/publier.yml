@@ -2,8 +2,8 @@ name: Publier Keyania
 
 on:
   schedule:
-    # Toutes les 15 minutes. Seul Instagram depend de ce passage : la
-    # publication Facebook a ete retiree du calendrier le 21/12/2026.
+    # Toutes les 15 minutes : Instagram publie a l'heure dite, Facebook est
+    # programme a l'avance chez Meta.
     - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
