@@ -158,5 +158,11 @@
     "post_id": null,
     "error": "heure depassee de plus de 6:00:00",
     "at": "2026-12-22T18:23:41.712901+01:00"
+  },
+  "20261222-1900-post02::instagram": {
+    "status": "error",
+    "attempts": 1,
+    "error": "Meta a refuse : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190, sous-code 460)",
+    "at": "2026-12-22T19:03:07.003982+01:00"
   }
 }
