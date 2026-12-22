@@ -2,8 +2,8 @@ name: Publier Keyania
 
 on:
   schedule:
-    # Toutes les 15 minutes : Instagram publie a l'heure dite, Facebook est
-    # programme a l'avance chez Meta.
+    # Toutes les 15 minutes. Les posts Facebook sont de toute facon confies
+    # a Meta a l'avance : seul Instagram depend de ce passage.
     - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:

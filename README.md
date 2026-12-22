@@ -99,7 +99,7 @@ Deposer les fichiers dans `media/`, ajouter une entree dans
 | Champ | Role |
 |---|---|
 | `id` | Identifiant unique. C'est lui qui empeche les doublons. |
-| `targets` | `["instagram"]`, `["facebook"]` ou les deux. Keyania publie sur les deux : Instagram en direct, Facebook en programmation native chez Meta. |
+| `targets` | `["instagram"]`, `["facebook"]` ou les deux. |
 | `type` | `image`, `carousel`, `reel`, `story` ou `text`. |
 | `media` | Noms des fichiers places dans `media/`. |
 | `caption` | La legende, reprise telle quelle, jamais modifiee. |
