@@ -41,3 +41,6 @@
 
 ## 2026-12-22 19:03 (Paris)
 - ECHEC instagram `20261222-1900-post02` (essai 1) : Meta a refuse : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190, sous-code 460)
+
+## 2026-12-22 22:58 (Paris)
+- ECHEC instagram `20261222-1900-post02` (essai 2) : Meta a refuse : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190, sous-code 460)
