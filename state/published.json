@@ -152,5 +152,11 @@
     "scheduled_at": "2026-12-21T19:00:00+01:00",
     "verified": "https://www.instagram.com/p/DhOE_CyD-Lu/",
     "at": "2026-12-21T19:03:13.327247+01:00"
+  },
+  "20261222-0900-post12::instagram": {
+    "status": "error",
+    "attempts": 1,
+    "error": "Meta a refuse : Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (code 190, sous-code 460)",
+    "at": "2026-12-22T10:50:18.737024+01:00"
   }
 }
