@@ -173,5 +173,12 @@
     "scheduled_at": "2026-12-23T09:00:00+01:00",
     "verified": "https://www.instagram.com/p/DhSJ5DcjQXd/",
     "at": "2026-12-23T09:03:08.344051+01:00"
+  },
+  "20261223-1900-post03::instagram": {
+    "status": "published",
+    "post_id": "18030081134948568",
+    "scheduled_at": "2026-12-23T19:00:00+01:00",
+    "verified": "https://www.instagram.com/p/DhTOh0yjYrp/",
+    "at": "2026-12-23T19:02:54.008764+01:00"
   }
 }
