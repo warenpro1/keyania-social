@@ -5,6 +5,9 @@ on:
     # 06:20 UTC = 07:20 heure de Paris en hiver
     - cron: "20 6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "state/.lancer-rapport"
 
 permissions:
   contents: write
