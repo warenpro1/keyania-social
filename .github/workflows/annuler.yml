@@ -1,0 +1,45 @@
+name: Annuler les Facebook en attente
+
+# Lancement manuel uniquement : cette action supprime chez Meta les
+# publications Facebook encore programmees. Elle ne touche a rien de paru.
+on:
+  workflow_dispatch:
+    inputs:
+      simulation:
+        description: "Simulation (liste les posts sans rien supprimer)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: publication-keyania
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  annuler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Annuler les publications en attente
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          DRY_RUN: ${{ inputs.simulation }}
+        run: python annuler.py
+      - name: Enregistrer le registre
+        run: |
+          if [ -n "$(git status --porcelain state/)" ]; then
+            git config user.name  "Publication Keyania"
+            git config user.email "actions@github.com"
+            git add state/
+            git commit -m "Annulation des Facebook en attente"
+            git push
+          else
+            echo "Aucun changement a enregistrer."
+          fi
