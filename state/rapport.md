@@ -1,16 +1,22 @@
 # Rapport Keyania — Thursday 24 December 2026
 
-_Genere le 24/12/2026 a 14:53 (Paris)_
+_Genere le 24/12/2026 a 20:22 (Paris)_
 
 
 ## Audience
-- Instagram @conciergeriekeyania : **5 abonnes**, 7 publications
+- Instagram @conciergeriekeyania : **5 abonnes**, 9 publications
 - Page Facebook Conciergerie Keyania : **1 abonnes**
 
 ## Portee Instagram, 7 derniers jours
 - Aucune donnee de portee encore disponible (Meta exige quelques jours d'activite et un minimum d'audience).
 
 ## Publications Instagram recentes
+- **24/12 a 20h18** — 23 h 14. Vous dormez. Un voyageur hésite entre votre logement et un au…
+  0 j'aime, 0 commentaires
+  https://www.instagram.com/p/DhV74t7gIeT/
+- **24/12 a 19h03** — 23 h 14. Vous dormez. Un voyageur hésite entre votre logement et un au…
+  2 j'aime, 2 commentaires
+  https://www.instagram.com/p/DhVzWyvmjGs/
 - **24/12 a 09h03** — Un prix figé perd des deux côtés. Trop bas l'été, trop haut l'hiver, e…
   0 j'aime, 0 commentaires
   https://www.instagram.com/p/DhUusyhDQWP/
@@ -34,7 +40,7 @@ _Genere le 24/12/2026 a 14:53 (Paris)_
   https://www.instagram.com/p/DhNDGG6kYL0/
 
 ## Programme
-- **13 publications** encore a venir dans le calendrier
-- Prochaine : 2026-12-24 19:00 — La vitesse de réponse
+- **12 publications** encore a venir dans le calendrier
+- Prochaine : 2026-12-25 09:00 — Le DPE
 - Stock epuise le **2026-12-30**
-- Aucun echec de publication
+- **1 entrees en echec** : 20261224-1900-post04::instagram
