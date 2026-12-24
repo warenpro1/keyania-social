@@ -192,10 +192,32 @@ def ig_wait_container(container_id, limit=300):
     raise PublishError("Instagram n'a pas fini de traiter le media (delai depasse).")
 
 
+def ig_deja_publie(caption):
+    """Garde-fou : un envoi peut reussir puis renvoyer une erreur (quota).
+    Avant toute reprise, on verifie si le contenu est deja en ligne."""
+    if DRY_RUN or not caption.strip():
+        return None
+    try:
+        recents = api("get", f"{IG_USER_ID}/media",
+                      fields="id,caption,permalink", limit=5)
+    except PublishError:
+        return None
+    debut = caption.strip()[:60]
+    for m in recents.get("data", []):
+        if (m.get("caption") or "").strip()[:60] == debut:
+            return m
+    return None
+
+
 def ig_publish(entry):
     kind = entry["type"]
     caption = entry.get("caption", "")
     files = entry.get("media", [])
+
+    deja = ig_deja_publie(caption)
+    if deja:
+        log(f"  deja en ligne, aucune republication : {deja.get('permalink','')}")
+        return deja["id"]
 
     if kind == "image":
         container = api("post", f"{IG_USER_ID}/media",
