@@ -1,19 +1,16 @@
 # Rapport Keyania — Thursday 24 December 2026
 
-_Genere le 24/12/2026 a 20:26 (Paris)_
+_Genere le 24/12/2026 a 20:38 (Paris)_
 
 
 ## Audience
-- Instagram @conciergeriekeyania : **5 abonnes**, 9 publications
+- Instagram @conciergeriekeyania : **5 abonnes**, 8 publications
 - Page Facebook Conciergerie Keyania : **1 abonnes**
 
 ## Portee Instagram, 7 derniers jours
 - Aucune donnee de portee encore disponible (Meta exige quelques jours d'activite et un minimum d'audience).
 
 ## Publications Instagram recentes
-- **24/12 a 20h18** — 23 h 14. Vous dormez. Un voyageur hésite entre votre logement et un au…
-  0 j'aime, 0 commentaires
-  https://www.instagram.com/p/DhV74t7gIeT/
 - **24/12 a 19h03** — 23 h 14. Vous dormez. Un voyageur hésite entre votre logement et un au…
   2 j'aime, 2 commentaires
   https://www.instagram.com/p/DhVzWyvmjGs/
@@ -38,6 +35,11 @@ _Genere le 24/12/2026 a 20:26 (Paris)_
 - **21/12 a 09h27** — Le numéro d'enregistrement est obligatoire depuis le 20 mai 2026. Le s…
   0 j'aime, 0 commentaires
   https://www.instagram.com/p/DhNDGG6kYL0/
+
+## Jeton
+- Le jeton s'identifie comme : **utilisateur ou autre** — keyaniapub (id 122095211163602065)
+- Identifiant de Page attendu : 1473038169235143
+- Un jeton de Page est derivable depuis ce jeton (bon signe)
 
 ## Page Facebook
 
