@@ -120,6 +120,23 @@ def main():
     else:
         L.append("- Aucune publication Instagram pour le moment.")
 
+    # ---------------- Jeton ----------------
+    L.append(section("Jeton").rstrip("\n"))
+    moi, err = get("me", fields="id,name")
+    if moi:
+        quoi = "Page" if str(moi.get("id")) == str(PAGE_ID) else "utilisateur ou autre"
+        L.append(f"- Le jeton s'identifie comme : **{quoi}** — {moi.get('name','?')} "
+                 f"(id {moi.get('id','?')})")
+        L.append(f"- Identifiant de Page attendu : {PAGE_ID}")
+    else:
+        L.append(f"- Jeton illisible : {err}")
+
+    perms, err = get(f"{PAGE_ID}/", fields="access_token")
+    if perms and perms.get("access_token"):
+        L.append("- Un jeton de Page est derivable depuis ce jeton (bon signe)")
+    elif err:
+        L.append(f"- Impossible de deriver un jeton de Page : {err}")
+
     # ---------------- Facebook ----------------
     L.append(section("Page Facebook").rstrip("\n"))
     pub, err = get(f"{PAGE_ID}/published_posts",
