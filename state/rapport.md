@@ -1,6 +1,6 @@
 # Rapport Keyania — Thursday 24 December 2026
 
-_Genere le 24/12/2026 a 20:38 (Paris)_
+_Genere le 24/12/2026 a 20:41 (Paris)_
 
 
 ## Audience
@@ -42,13 +42,17 @@ _Genere le 24/12/2026 a 20:38 (Paris)_
 - Un jeton de Page est derivable depuis ce jeton (bon signe)
 
 ## Page Facebook
+- **5 publications** visibles sur la Page :
+  - 24/12 a 19h00 — 23 h 14. Vous dormez. Un voyageur hésite entre votre logemen…
+  - 24/12 a 09h00 — Un prix figé perd des deux côtés. Trop bas l'été, trop haut …
+  - 23/12 a 19h00 — 1 500 € encaissés sur le mois. Voilà exactement où ils vont.…
+  - 23/12 a 09h00 — Huit photos suffisent. Mais pas dans n'importe quel ordre.…
+  - 22/12 a 19h00 — Votre bien tourne. Sans vous. Ce n'est pas un slogan, c'est …
+- **12 publications en attente** chez Meta
+- Prochaine publication Facebook : **25/12 a 09h00**
 
 ## Programme
 - **12 publications** encore a venir dans le calendrier
 - Prochaine : 2026-12-25 09:00 — Le DPE
 - Stock epuise le **2026-12-30**
 - Aucun echec de publication
-
-## Points d'attention
-- publications Facebook illisibles ((#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.)
-- file Facebook illisible (Invalid OAuth 2.0 Access Token)
