@@ -65,3 +65,6 @@
 
 ## 2026-12-24 19:03 (Paris)
 - ECHEC instagram `20261224-1900-post04` (essai 1) : Meta a refuse : Application request limit reached (code 4, sous-code 2207051)
+
+## 2026-12-24 20:17 (Paris)
+- ECHEC instagram `20261224-1900-post04` (essai 2) : Meta a refuse : Application request limit reached (code 4, sous-code 2207051)

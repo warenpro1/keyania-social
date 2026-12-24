@@ -190,8 +190,8 @@
   },
   "20261224-1900-post04::instagram": {
     "status": "error",
-    "attempts": 1,
+    "attempts": 2,
     "error": "Meta a refuse : Application request limit reached (code 4, sous-code 2207051)",
-    "at": "2026-12-24T19:03:08.108786+01:00"
+    "at": "2026-12-24T20:17:41.575294+01:00"
   }
 }
