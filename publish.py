@@ -48,7 +48,7 @@ FB_MIN_LEAD = timedelta(minutes=10)
 # publie pas a contretemps, on le signale.
 IG_GRACE = timedelta(hours=6)
 # Nombre d'echecs consecutifs avant abandon definitif d'une entree.
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 8
 
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in ("1", "true", "yes")
 
@@ -179,6 +179,7 @@ def ig_wait_container(container_id, limit=300):
     if DRY_RUN:
         return
     waited = 0
+    pause = 15
     while waited < limit:
         status = api("get", container_id, fields="status_code,status")
         code = status.get("status_code")
@@ -186,8 +187,8 @@ def ig_wait_container(container_id, limit=300):
             return
         if code in ("ERROR", "EXPIRED"):
             raise PublishError(f"Conteneur Instagram {code} : {status.get('status')}")
-        time.sleep(5)
-        waited += 5
+        time.sleep(pause)
+        waited += pause
     raise PublishError("Instagram n'a pas fini de traiter le media (delai depasse).")
 
 
@@ -207,7 +208,7 @@ def ig_publish(entry):
                         image_url=media_url(name), is_carousel_item="true")["id"]
             children.append(child)
         for child in children:
-            ig_wait_container(child)
+            ig_wait_container(child, limit=60)
         container = api("post", f"{IG_USER_ID}/media", media_type="CAROUSEL",
                         children=",".join(children), caption=caption)["id"]
 
