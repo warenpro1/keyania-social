@@ -56,88 +56,112 @@
     "at": "2026-12-20T20:42:03.261829+01:00"
   },
   "20261225-0900-post15::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105076765583094",
     "scheduled_at": "2026-12-25T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 25/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261225-1900-post05::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105077455583094",
     "scheduled_at": "2026-12-25T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 25/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261226-0900-post16::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105078157583094",
     "scheduled_at": "2026-12-26T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 26/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261226-1900-post06::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105078799583094",
     "scheduled_at": "2026-12-26T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 26/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261227-0900-post17::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105079633583094",
     "scheduled_at": "2026-12-27T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 27/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261227-1900-post07::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105080509583094",
     "scheduled_at": "2026-12-27T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 27/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261228-0900-post18::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105081421583094",
     "scheduled_at": "2026-12-28T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 28/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261228-1900-post08::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105081985583094",
     "scheduled_at": "2026-12-28T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 28/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261229-0900-post19::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105082807583094",
     "scheduled_at": "2026-12-29T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 29/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261229-1900-post09::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105083269583094",
     "scheduled_at": "2026-12-29T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 29/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261230-0900-post20::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105083869583094",
     "scheduled_at": "2026-12-30T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 30/12/2026 a 09:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261230-1900-post10::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1473038169235143_122105084367583094",
     "scheduled_at": "2026-12-30T19:00:00+01:00",
     "verified": "en attente chez Meta pour le 30/12/2026 a 19:00",
-    "at": "2026-12-20T20:42:03.261829+01:00"
+    "at": "2026-12-20T20:42:03.261829+01:00",
+    "cancelled_at": "2026-12-25T00:13:58.088735+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261221-0900-post11::instagram": {
     "status": "published",
