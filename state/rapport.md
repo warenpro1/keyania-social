@@ -1,6 +1,6 @@
 # Rapport Keyania — Thursday 24 December 2026
 
-_Genere le 24/12/2026 a 20:22 (Paris)_
+_Genere le 24/12/2026 a 20:26 (Paris)_
 
 
 ## Audience
@@ -39,8 +39,14 @@ _Genere le 24/12/2026 a 20:22 (Paris)_
   0 j'aime, 0 commentaires
   https://www.instagram.com/p/DhNDGG6kYL0/
 
+## Page Facebook
+
 ## Programme
 - **12 publications** encore a venir dans le calendrier
 - Prochaine : 2026-12-25 09:00 — Le DPE
 - Stock epuise le **2026-12-30**
-- **1 entrees en echec** : 20261224-1900-post04::instagram
+- Aucun echec de publication
+
+## Points d'attention
+- publications Facebook illisibles ((#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.)
+- file Facebook illisible (Invalid OAuth 2.0 Access Token)
