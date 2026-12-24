@@ -101,8 +101,29 @@ def media_url(name):
     return f"{MEDIA_BASE_URL}/{name.lstrip('/')}"
 
 
-def api(method, path, **params):
-    params["access_token"] = TOKEN
+_page_token_cache = {}
+
+
+def page_token():
+    """Les operations sur la Page exigent un jeton de Page. Le jeton stocke
+    peut etre un jeton utilisateur : on en derive celui de la Page a chaud,
+    ce qui rend le systeme insensible aux changements d'administrateur."""
+    if "v" in _page_token_cache:
+        return _page_token_cache["v"]
+    jeton = TOKEN
+    try:
+        res = api("get", PAGE_ID, fields="access_token", _token=TOKEN)
+        if res.get("access_token"):
+            jeton = res["access_token"]
+            log("  jeton de Page derive du jeton stocke")
+    except Exception as exc:  # noqa: BLE001
+        log(f"  derivation du jeton de Page impossible : {exc}")
+    _page_token_cache["v"] = jeton
+    return jeton
+
+
+def api(method, path, _token=None, **params):
+    params["access_token"] = _token or TOKEN
     url = f"{GRAPH}/{path.lstrip('/')}"
     if DRY_RUN and method.lower() == "post":
         log(f"  [SIMULATION] POST {path} {dict((k, v) for k, v in params.items() if k != 'access_token')}")
@@ -137,22 +158,24 @@ def fb_publish(entry, when, publish_now):
         timing = {"published": "false",
                   "scheduled_publish_time": int(when.timestamp())}
 
+    jp = page_token()
+
     if kind == "image" and len(files) == 1:
-        res = api("post", f"{PAGE_ID}/photos",
+        res = api("post", f"{PAGE_ID}/photos", _token=jp,
                   url=media_url(files[0]), caption=caption, **timing)
 
     elif kind == "carousel":
         fbids = []
         for name in files:
-            child = api("post", f"{PAGE_ID}/photos",
+            child = api("post", f"{PAGE_ID}/photos", _token=jp,
                         url=media_url(name), published="false", temporary="false")
             fbids.append(child["id"])
         attached = {f"attached_media[{i}]": json.dumps({"media_fbid": fid})
                     for i, fid in enumerate(fbids)}
-        res = api("post", f"{PAGE_ID}/feed", message=caption, **attached, **timing)
+        res = api("post", f"{PAGE_ID}/feed", _token=jp, message=caption, **attached, **timing)
 
     elif kind in ("reel", "video"):
-        res = api("post", f"{PAGE_ID}/videos",
+        res = api("post", f"{PAGE_ID}/videos", _token=jp,
                   file_url=media_url(files[0]), description=caption, **timing)
 
     elif kind == "story":
@@ -162,7 +185,7 @@ def fb_publish(entry, when, publish_now):
         )
 
     elif kind == "text":
-        res = api("post", f"{PAGE_ID}/feed", message=caption, **timing)
+        res = api("post", f"{PAGE_ID}/feed", _token=jp, message=caption, **timing)
 
     else:
         raise PublishError(f"Type inconnu pour Facebook : {kind!r}")
@@ -264,7 +287,8 @@ def verify(platform, post_id):
         if platform == "instagram":
             res = api("get", post_id, fields="id,permalink,timestamp")
             return res.get("permalink", "ok")
-        res = api("get", post_id, fields="id,created_time,scheduled_publish_time,is_published")
+        res = api("get", post_id, _token=page_token(),
+                  fields="id,created_time,scheduled_publish_time,is_published")
         if res.get("is_published") is False and res.get("scheduled_publish_time"):
             quand = datetime.fromtimestamp(int(res["scheduled_publish_time"]), TZ)
             return f"en attente chez Meta pour le {quand:%d/%m/%Y a %H:%M}"

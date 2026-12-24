@@ -27,8 +27,20 @@ TOKEN = os.environ.get("META_PAGE_TOKEN", "").strip()
 notes = []
 
 
-def get(path, **params):
-    params["access_token"] = TOKEN
+_pt = {}
+
+
+def page_token():
+    """Derive a chaud le jeton de Page depuis le jeton stocke."""
+    if "v" in _pt:
+        return _pt["v"]
+    res, _ = get(PAGE_ID, _token=TOKEN, fields="access_token")
+    _pt["v"] = (res or {}).get("access_token") or TOKEN
+    return _pt["v"]
+
+
+def get(path, _token=None, **params):
+    params["access_token"] = _token or TOKEN
     try:
         r = requests.get(f"{GRAPH}/{path.lstrip('/')}", params=params, timeout=60)
         p = r.json()
@@ -139,10 +151,11 @@ def main():
 
     # ---------------- Facebook ----------------
     L.append(section("Page Facebook").rstrip("\n"))
-    pub, err = get(f"{PAGE_ID}/published_posts",
+    jp = page_token()
+    pub, err = get(f"{PAGE_ID}/published_posts", _token=jp,
                    fields="id,message,created_time,permalink_url", limit=5)
     if pub is None:
-        pub, err = get(f"{PAGE_ID}/feed",
+        pub, err = get(f"{PAGE_ID}/feed", _token=jp,
                        fields="id,message,created_time,permalink_url", limit=5)
     if pub and pub.get("data"):
         L.append(f"- **{len(pub['data'])} publications** visibles sur la Page :")
@@ -159,7 +172,7 @@ def main():
     else:
         notes.append(f"publications Facebook illisibles ({err})")
 
-    sch, err = get(f"{PAGE_ID}/scheduled_posts",
+    sch, err = get(f"{PAGE_ID}/scheduled_posts", _token=jp,
                    fields="id,scheduled_publish_time", limit=50)
     if sch and sch.get("data") is not None:
         n = len(sch["data"])
