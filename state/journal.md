@@ -68,3 +68,17 @@
 
 ## 2026-12-24 20:17 (Paris)
 - ECHEC instagram `20261224-1900-post04` (essai 2) : Meta a refuse : Application request limit reached (code 4, sous-code 2207051)
+
+## 2026-12-25 00:16 (Paris)
+- Facebook `20261225-1900-post15` programme — en attente chez Meta pour le 25/12/2026 a 19:00
+- Facebook `20261226-1900-post05` programme — en attente chez Meta pour le 26/12/2026 a 19:00
+- Facebook `20261227-1900-post16` programme — en attente chez Meta pour le 27/12/2026 a 19:00
+- Facebook `20261228-1900-post06` programme — en attente chez Meta pour le 28/12/2026 a 19:00
+- Facebook `20261229-1900-post17` programme — en attente chez Meta pour le 29/12/2026 a 19:00
+- Facebook `20261230-1900-post07` programme — en attente chez Meta pour le 30/12/2026 a 19:00
+- Facebook `20261231-1900-post18` programme — en attente chez Meta pour le 31/12/2026 a 19:00
+- Facebook `20270101-1900-post08` programme — en attente chez Meta pour le 01/01/2027 a 19:00
+- Facebook `20270102-1900-post19` programme — en attente chez Meta pour le 02/01/2027 a 19:00
+- Facebook `20270103-1900-post09` programme — en attente chez Meta pour le 03/01/2027 a 19:00
+- Facebook `20270104-1900-post20` programme — en attente chez Meta pour le 04/01/2027 a 19:00
+- Facebook `20270105-1900-post10` programme — en attente chez Meta pour le 05/01/2027 a 19:00
