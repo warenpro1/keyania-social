@@ -120,6 +120,40 @@ def main():
     else:
         L.append("- Aucune publication Instagram pour le moment.")
 
+    # ---------------- Facebook ----------------
+    L.append(section("Page Facebook").rstrip("\n"))
+    pub, err = get(f"{PAGE_ID}/published_posts",
+                   fields="id,message,created_time,permalink_url", limit=5)
+    if pub is None:
+        pub, err = get(f"{PAGE_ID}/feed",
+                       fields="id,message,created_time,permalink_url", limit=5)
+    if pub and pub.get("data"):
+        L.append(f"- **{len(pub['data'])} publications** visibles sur la Page :")
+        for m in pub["data"]:
+            try:
+                q = datetime.fromisoformat(m["created_time"].replace("+0000", "+00:00")).astimezone(TZ)
+                q = f"{q:%d/%m a %Hh%M}"
+            except Exception:  # noqa: BLE001
+                q = m.get("created_time", "?")
+            txt = (m.get("message") or "").split("\n")[0][:60]
+            L.append(f"  - {q} — {txt}…")
+    elif pub is not None:
+        L.append("- **Aucune publication visible sur la Page Facebook.**")
+    else:
+        notes.append(f"publications Facebook illisibles ({err})")
+
+    sch, err = get(f"{PAGE_ID}/scheduled_posts",
+                   fields="id,scheduled_publish_time", limit=50)
+    if sch and sch.get("data") is not None:
+        n = len(sch["data"])
+        L.append(f"- **{n} publications en attente** chez Meta")
+        if n:
+            dates = sorted(int(x.get("scheduled_publish_time", 0)) for x in sch["data"])
+            prochaine = datetime.fromtimestamp(dates[0], TZ)
+            L.append(f"- Prochaine publication Facebook : **{prochaine:%d/%m a %Hh%M}**")
+    else:
+        notes.append(f"file Facebook illisible ({err})")
+
     # ---------------- Programme ----------------
     L.append(section("Programme").rstrip("\n"))
     try:
