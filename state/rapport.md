@@ -1,6 +1,6 @@
-# Rapport Keyania — Thursday 24 December 2026
+# Rapport Keyania — Friday 25 December 2026
 
-_Genere le 24/12/2026 a 20:41 (Paris)_
+_Genere le 25/12/2026 a 01:31 (Paris)_
 
 
 ## Audience
@@ -48,11 +48,11 @@ _Genere le 24/12/2026 a 20:41 (Paris)_
   - 23/12 a 19h00 — 1 500 € encaissés sur le mois. Voilà exactement où ils vont.…
   - 23/12 a 09h00 — Huit photos suffisent. Mais pas dans n'importe quel ordre.…
   - 22/12 a 19h00 — Votre bien tourne. Sans vous. Ce n'est pas un slogan, c'est …
-- **12 publications en attente** chez Meta
-- Prochaine publication Facebook : **25/12 a 09h00**
+- **15 publications en attente** chez Meta
+- Prochaine publication Facebook : **25/12 a 19h00**
 
 ## Programme
-- **12 publications** encore a venir dans le calendrier
-- Prochaine : 2026-12-25 09:00 — Le DPE
-- Stock epuise le **2026-12-30**
+- **18 publications** encore a venir dans le calendrier
+- Prochaine : 2026-12-25 19:00 — Le DPE
+- Stock epuise le **2027-01-05**
 - Aucun echec de publication
