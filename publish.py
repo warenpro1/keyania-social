@@ -392,5 +392,18 @@ def main():
     return 0
 
 
+def confirmer_facebook():
+    """Lecture seule, pour le calendrier : une erreur ici ne bloque jamais rien."""
+    if DRY_RUN:
+        return
+    try:
+        import confirmer_facebook as c
+        c.main()
+    except Exception as exc:  # noqa: BLE001
+        log(f"Confirmation Facebook ignoree : {exc}")
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    confirmer_facebook()
+    sys.exit(code)
