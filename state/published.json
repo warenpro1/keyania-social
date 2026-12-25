@@ -437,5 +437,26 @@
     "scheduled_at": "2027-01-05T09:00:00+01:00",
     "verified": "en attente chez Meta pour le 05/01/2027 a 09:00",
     "at": "2026-12-25T02:05:36.947276+01:00"
+  },
+  "20261226-1200-reel01-fb::facebook": {
+    "status": "scheduled",
+    "post_id": "1159819983712674",
+    "scheduled_at": "2026-12-26T12:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:13:04.449461+01:00"
+  },
+  "20261226-2000-reel02-fb::facebook": {
+    "status": "scheduled",
+    "post_id": "3299908710207327",
+    "scheduled_at": "2026-12-26T20:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:13:04.449461+01:00"
+  },
+  "20261227-1200-reel03-fb::facebook": {
+    "status": "scheduled",
+    "post_id": "1183677754293653",
+    "scheduled_at": "2026-12-27T12:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:13:04.449461+01:00"
   }
 }

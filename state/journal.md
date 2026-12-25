@@ -104,3 +104,8 @@
 - Facebook `20270103-0900-post09` programme — en attente chez Meta pour le 03/01/2027 a 09:00
 - Facebook `20270104-0900-post20` programme — en attente chez Meta pour le 04/01/2027 a 09:00
 - Facebook `20270105-0900-post10` programme — en attente chez Meta pour le 05/01/2027 a 09:00
+
+## 2026-12-25 02:13 (Paris)
+- Facebook `20261226-1200-reel01-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261226-2000-reel02-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261227-1200-reel03-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
