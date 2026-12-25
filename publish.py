@@ -270,7 +270,8 @@ def ig_publish(entry):
     else:
         raise PublishError(f"Type inconnu pour Instagram : {kind!r}")
 
-    ig_wait_container(container)
+    # Les Reels en pleine qualite (pres de 100 Mo) demandent plus de temps a Meta.
+    ig_wait_container(container, limit=1200 if kind in ("reel", "video") else 300)
     res = api("post", f"{IG_USER_ID}/media_publish", creation_id=container)
     return res["id"]
 
