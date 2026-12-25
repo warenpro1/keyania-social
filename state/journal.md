@@ -123,3 +123,9 @@
 - Facebook `20261226-2000-reel02-fb-v3` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
 - Facebook `20261227-1200-reel03-fb-v3` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
 - Facebook `20261227-2000-reel04-fb-v2` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+
+## 2026-12-25 04:58 (Paris)
+- Facebook `20261226-1200-reel01-fb-v4` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261226-2000-reel02-fb-v4` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261227-1200-reel03-fb-v4` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261227-2000-reel04-fb-v3` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
