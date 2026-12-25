@@ -464,5 +464,26 @@
     "at": "2026-12-25T02:13:04.449461+01:00",
     "cancelled_at": "2026-12-25T02:15:47.873566+01:00",
     "note": "annule pour passage a un carrousel par jour"
+  },
+  "20261226-1200-reel01-fb-v2::facebook": {
+    "status": "scheduled",
+    "post_id": "1157328463800195",
+    "scheduled_at": "2026-12-26T12:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:16:35.607894+01:00"
+  },
+  "20261226-2000-reel02-fb-v2::facebook": {
+    "status": "scheduled",
+    "post_id": "1514618493951826",
+    "scheduled_at": "2026-12-26T20:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:16:35.607894+01:00"
+  },
+  "20261227-1200-reel03-fb-v2::facebook": {
+    "status": "scheduled",
+    "post_id": "1459736575888705",
+    "scheduled_at": "2026-12-27T12:00:00+01:00",
+    "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
+    "at": "2026-12-25T02:16:35.607894+01:00"
   }
 }
