@@ -87,3 +87,20 @@
 - Facebook `20261226-0815-reel01-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
 - Facebook `20261226-1230-reel02-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
 - Facebook `20261226-2100-reel03-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+
+## 2026-12-25 02:05 (Paris)
+- Facebook `20261225-0900-post15-b` programme — en attente chez Meta pour le 25/12/2026 a 09:00
+- Facebook `20261226-0815-reel01-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261226-0900-post05` programme — en attente chez Meta pour le 26/12/2026 a 09:00
+- Facebook `20261226-1230-reel02-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261226-2100-reel03-fb` programme — verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)
+- Facebook `20261227-0900-post16` programme — en attente chez Meta pour le 27/12/2026 a 09:00
+- Facebook `20261228-0900-post06` programme — en attente chez Meta pour le 28/12/2026 a 09:00
+- Facebook `20261229-0900-post17` programme — en attente chez Meta pour le 29/12/2026 a 09:00
+- Facebook `20261230-0900-post07` programme — en attente chez Meta pour le 30/12/2026 a 09:00
+- Facebook `20261231-0900-post18` programme — en attente chez Meta pour le 31/12/2026 a 09:00
+- Facebook `20270101-0900-post08` programme — en attente chez Meta pour le 01/01/2027 a 09:00
+- Facebook `20270102-0900-post19` programme — en attente chez Meta pour le 02/01/2027 a 09:00
+- Facebook `20270103-0900-post09` programme — en attente chez Meta pour le 03/01/2027 a 09:00
+- Facebook `20270104-0900-post20` programme — en attente chez Meta pour le 04/01/2027 a 09:00
+- Facebook `20270105-0900-post10` programme — en attente chez Meta pour le 05/01/2027 a 09:00
