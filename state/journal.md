@@ -132,3 +132,6 @@
 
 ## 2026-12-25 09:04 (Paris)
 - ECHEC instagram `20261225-0900-post15-b` (essai 1) : Meta a refuse : Application request limit reached (code 4, sous-code 2207051)
+
+## 2026-12-25 09:16 (Paris)
+- Instagram `20261225-0900-post15-b` publie — https://www.instagram.com/p/DhXTncxIOnZ/

@@ -566,9 +566,10 @@
     "at": "2026-12-25T04:58:32.988486+01:00"
   },
   "20261225-0900-post15-b::instagram": {
-    "status": "error",
-    "attempts": 1,
-    "error": "Meta a refuse : Application request limit reached (code 4, sous-code 2207051)",
-    "at": "2026-12-25T09:04:13.978968+01:00"
+    "status": "published",
+    "post_id": "18134214272499207",
+    "scheduled_at": "2026-12-25T09:00:00+01:00",
+    "verified": "https://www.instagram.com/p/DhXTncxIOnZ/",
+    "at": "2026-12-25T09:16:19.655741+01:00"
   }
 }
