@@ -328,25 +328,31 @@
     "note": "annule pour passage a un carrousel par jour"
   },
   "20261226-0815-reel01-fb::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "4600118430231615",
     "scheduled_at": "2026-12-26T08:15:00+01:00",
     "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
-    "at": "2026-12-25T02:05:36.947276+01:00"
+    "at": "2026-12-25T02:05:36.947276+01:00",
+    "cancelled_at": "2026-12-25T02:11:38.049467+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261226-1230-reel02-fb::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1484784026559834",
     "scheduled_at": "2026-12-26T12:30:00+01:00",
     "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
-    "at": "2026-12-25T02:05:36.947276+01:00"
+    "at": "2026-12-25T02:05:36.947276+01:00",
+    "cancelled_at": "2026-12-25T02:11:38.049467+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261226-2100-reel03-fb::facebook": {
-    "status": "scheduled",
+    "status": "cancelled",
     "post_id": "1172387112061821",
     "scheduled_at": "2026-12-26T21:00:00+01:00",
     "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
-    "at": "2026-12-25T02:05:36.947276+01:00"
+    "at": "2026-12-25T02:05:36.947276+01:00",
+    "cancelled_at": "2026-12-25T02:11:38.049467+01:00",
+    "note": "annule pour passage a un carrousel par jour"
   },
   "20261225-0900-post15-b::facebook": {
     "status": "scheduled",
