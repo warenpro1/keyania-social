@@ -564,5 +564,11 @@
     "scheduled_at": "2026-12-27T20:00:00+01:00",
     "verified": "verification impossible : Meta a refuse : (#100) Tried accessing nonexisting field (is_published) (code 100, sous-code None)",
     "at": "2026-12-25T04:58:32.988486+01:00"
+  },
+  "20261225-0900-post15-b::instagram": {
+    "status": "error",
+    "attempts": 1,
+    "error": "Meta a refuse : Application request limit reached (code 4, sous-code 2207051)",
+    "at": "2026-12-25T09:04:13.978968+01:00"
   }
 }
