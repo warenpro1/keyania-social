@@ -5,6 +5,10 @@ name: Annuler les Facebook en attente
 on:
   workflow_dispatch:
     inputs:
+      ids:
+        description: "Ids exacts a annuler, separes par des virgules (obligatoire)"
+        type: string
+        required: true
       simulation:
         description: "Simulation (liste les posts sans rien supprimer)"
         type: boolean
@@ -31,6 +35,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           DRY_RUN: ${{ inputs.simulation }}
+          IDS: ${{ inputs.ids }}
         run: python annuler.py
       - name: Enregistrer le registre
         run: |

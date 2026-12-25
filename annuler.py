@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Annule les publications Facebook encore en attente chez Meta.
+"""Annule des publications Facebook encore en attente chez Meta.
 
-Ne touche qu'aux entrees '<id>::facebook' marquees 'scheduled' dont l'heure
-est encore a venir : un post deja paru ne peut donc pas etre supprime.
-Les visuels et les legendes restent dans le depot, rien n'est perdu.
+Il faut NOMMER les posts a annuler via IDS (liste separee par des virgules).
+Sans liste, le script ne fait rien : une annulation en masse emporterait les
+contenus programmes par ailleurs, ce qui est deja arrive le 25/12/2026.
+Un post deja paru n'est jamais supprime. Les visuels et les legendes restent
+dans le depot, rien n'est perdu.
 """
 import json, os, sys
 from datetime import datetime
@@ -36,16 +38,28 @@ def main():
     state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
     now = datetime.now(TZ)
 
+    voulus = [x.strip() for x in os.environ.get("IDS", "").split(",") if x.strip()]
+    if not voulus:
+        print("ERREUR : aucun id fourni dans IDS. Rien n'a ete annule.")
+        print("Renseigne les ids exacts a annuler, separes par des virgules.")
+        return 1
+
     cibles = []
-    for key, rec in state.items():
-        if not key.endswith("::facebook") or rec.get("status") != "scheduled":
+    introuvables = []
+    for ident in voulus:
+        key = ident if ident.endswith("::facebook") else f"{ident}::facebook"
+        rec = state.get(key)
+        if not rec or rec.get("status") != "scheduled":
+            introuvables.append(f"{key} (pas en attente)")
             continue
         quand = rec.get("scheduled_at")
-        if not quand:
+        if not quand or datetime.fromisoformat(quand) <= now:
+            introuvables.append(f"{key} (heure passee, on n'y touche pas)")
             continue
-        if datetime.fromisoformat(quand) <= now:
-            continue                      # deja paru : on n'y touche pas
         cibles.append((key, rec))
+
+    for i in introuvables:
+        print(f"  IGNORE {i}")
 
     if not cibles:
         print("Aucune publication Facebook en attente. Rien a annuler.")
