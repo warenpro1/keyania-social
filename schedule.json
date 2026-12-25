@@ -276,6 +276,32 @@
     "scheduled_at": "2026-12-27 09:00"
   },
   {
+    "id": "20261227-2000-reel04-ig",
+    "titre": "11 h, départ. 16 h, arrivée.",
+    "targets": [
+      "instagram"
+    ],
+    "type": "reel",
+    "media": [
+      "20261227-2000-reel04-11h-16h-voix.mp4"
+    ],
+    "caption": "Ménage Airbnb : que se passe-t-il entre deux voyageurs ?\n\n11 h, le premier part. 16 h, le suivant arrive. Entre les deux, il faut :\n\n• faire le ménage\n• changer le linge\n• remettre du savon et du café\n• tout contrôler\n• envoyer les codes d'accès\n• et gérer l'imprévu, comme l'ampoule qui lâche à 14 h 30\n\nEt on recommence à chaque départ.\n\nChez KEYANIA, on coordonne vos prestataires. Vous validez chaque dépense, on s'occupe du reste.\n\nOn audite votre annonce gratuitement, par écrit, sous 24 h. Lien en bio.\n\nVotre pire surprise après un départ ? Racontez 👇\n\nScénario d'illustration.\n\n#ménageairbnb #conciergerieairbnb #hôteairbnb #locationcourtedurée #gestionlocative",
+    "scheduled_at": "2026-12-27 20:00"
+  },
+  {
+    "id": "20261227-2000-reel04-fb",
+    "titre": "11 h, départ. 16 h, arrivée.",
+    "targets": [
+      "facebook"
+    ],
+    "type": "reel",
+    "media": [
+      "20261227-2000-reel04-11h-16h-voix.mp4"
+    ],
+    "caption": "Vous louez en courte durée : qui s'occupe de votre logement entre 11 h et 16 h ?\n\nUn voyageur part, le suivant arrive l'après-midi même. Il reste quelques heures pour le ménage, le linge, les produits d'accueil, le contrôle et les codes d'accès. Et parfois, une ampoule lâche au pire moment.\n\nChez KEYANIA, on coordonne tout avec des prestataires que vous avez validés. Une dépense à prévoir ? On vous prévient, et c'est vous qui décidez.\n\n👉 Recevez l'audit gratuit de votre annonce, écrit, sous 24 h : https://keyania.com/audit-gratuit\n\nChez vous, qui gère les jours de départ ?\n\nScénario d'illustration.",
+    "scheduled_at": "2026-12-27 20:00"
+  },
+  {
     "id": "20261228-0900-post06",
     "titre": "Ce qui cloche dans votre annonce",
     "targets": [
