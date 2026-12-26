@@ -583,5 +583,11 @@
     "post_id": null,
     "error": "heure depassee de plus de 6:00:00",
     "at": "2026-12-26T19:04:10.319190+01:00"
+  },
+  "20261226-2000-reel02-ig::instagram": {
+    "status": "error",
+    "attempts": 1,
+    "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
+    "at": "2026-12-26T20:04:08.352870+01:00"
   }
 }
