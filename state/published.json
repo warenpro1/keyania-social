@@ -571,5 +571,11 @@
     "scheduled_at": "2026-12-25T09:00:00+01:00",
     "verified": "https://www.instagram.com/p/DhXTncxIOnZ/",
     "at": "2026-12-25T09:16:19.655741+01:00"
+  },
+  "20261226-0900-post05::instagram": {
+    "status": "error",
+    "attempts": 1,
+    "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
+    "at": "2026-12-26T09:04:43.849364+01:00"
   }
 }

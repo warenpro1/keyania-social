@@ -135,3 +135,6 @@
 
 ## 2026-12-25 09:16 (Paris)
 - Instagram `20261225-0900-post15-b` publie — https://www.instagram.com/p/DhXTncxIOnZ/
+
+## 2026-12-26 09:04 (Paris)
+- ECHEC instagram `20261226-0900-post05` (essai 1) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
