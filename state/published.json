@@ -573,15 +573,15 @@
     "at": "2026-12-25T09:16:19.655741+01:00"
   },
   "20261226-0900-post05::instagram": {
-    "status": "error",
-    "attempts": 2,
-    "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
-    "at": "2026-12-26T12:04:32.703410+01:00"
+    "status": "abandoned",
+    "post_id": null,
+    "error": "heure depassee de plus de 6:00:00",
+    "at": "2026-12-26T15:02:30.825633+01:00"
   },
   "20261226-1200-reel01-ig::instagram": {
     "status": "error",
-    "attempts": 1,
+    "attempts": 2,
     "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
-    "at": "2026-12-26T12:04:32.703410+01:00"
+    "at": "2026-12-26T15:02:30.825633+01:00"
   }
 }

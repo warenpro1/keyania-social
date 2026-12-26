@@ -142,3 +142,7 @@
 ## 2026-12-26 12:04 (Paris)
 - ECHEC instagram `20261226-1200-reel01-ig` (essai 1) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
 - ECHEC instagram `20261226-0900-post05` (essai 2) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
+
+## 2026-12-26 15:02 (Paris)
+- ECHEC instagram `20261226-1200-reel01-ig` (essai 2) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
+- ABANDON Instagram `20261226-0900-post05` : creneau manque.
