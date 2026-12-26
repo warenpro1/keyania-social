@@ -1,6 +1,6 @@
-# Rapport Keyania — Friday 25 December 2026
+# Rapport Keyania — Saturday 26 December 2026
 
-_Genere le 25/12/2026 a 14:47 (Paris)_
+_Genere le 26/12/2026 a 14:04 (Paris)_
 
 
 ## Audience
@@ -18,10 +18,10 @@ _Genere le 25/12/2026 a 14:47 (Paris)_
 ## Page Facebook
 
 ## Programme
-- **19 publications** encore a venir dans le calendrier
-- Prochaine : 2026-12-26 09:00 — Qui encaisse vos loyers
+- **16 publications** encore a venir dans le calendrier
+- Prochaine : 2026-12-26 20:00 — Donnez-lui un nom
 - Stock epuise le **2027-01-05**
-- Aucun echec de publication
+- **2 entrees en echec** : 20261226-0900-post05::instagram, 20261226-1200-reel01-ig::instagram
 
 ## Points d'attention
 - profil Instagram indisponible (API access blocked.)
