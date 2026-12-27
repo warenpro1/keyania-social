@@ -161,3 +161,6 @@
 
 ## 2026-12-27 09:03 (Paris)
 - ECHEC instagram `20261227-0900-post16` (essai 1) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
+
+## 2026-12-27 09:13 (Paris)
+- ECHEC instagram `20261227-0900-post16` (essai 2) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
