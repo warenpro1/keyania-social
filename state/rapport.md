@@ -1,6 +1,6 @@
-# Rapport Keyania — Wednesday 30 December 2026
+# Rapport Keyania — Thursday 31 December 2026
 
-_Genere le 30/12/2026 a 15:20 (Paris)_
+_Genere le 31/12/2026 a 15:33 (Paris)_
 
 
 ## Audience
@@ -18,10 +18,10 @@ _Genere le 30/12/2026 a 15:20 (Paris)_
 ## Page Facebook
 
 ## Programme
-- **6 publications** encore a venir dans le calendrier
-- Prochaine : 2026-12-31 09:00 — Les équipements
+- **5 publications** encore a venir dans le calendrier
+- Prochaine : 2027-01-01 09:00 — Comment arrêter
 - Stock epuise le **2027-01-05**
-- **9 entrees en echec** : 20261226-0900-post05::instagram, 20261226-1200-reel01-ig::instagram, 20261226-2000-reel02-ig::instagram, 20261227-0900-post16::instagram, 20261227-1200-reel03-ig::instagram
+- **10 entrees en echec** : 20261226-0900-post05::instagram, 20261226-1200-reel01-ig::instagram, 20261226-2000-reel02-ig::instagram, 20261227-0900-post16::instagram, 20261227-1200-reel03-ig::instagram
 
 ## Points d'attention
 - profil Instagram indisponible (API access blocked.)
