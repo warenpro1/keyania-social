@@ -223,3 +223,6 @@
 
 ## 2026-12-30 17:33 (Paris)
 - ABANDON Instagram `20261230-0900-post07` : creneau manque.
+
+## 2026-12-31 09:03 (Paris)
+- ECHEC instagram `20261231-0900-post18` (essai 1) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
