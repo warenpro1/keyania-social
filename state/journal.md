@@ -244,3 +244,6 @@
 
 ## 2027-01-01 13:48 (Paris)
 - ECHEC instagram `20270101-0900-post08` (essai 3) : Meta a refuse : API access blocked. (code 200, sous-code 5258005)
+
+## 2027-01-01 19:03 (Paris)
+- ABANDON Instagram `20270101-0900-post08` : creneau manque.

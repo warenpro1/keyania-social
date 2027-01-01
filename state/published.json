@@ -633,9 +633,9 @@
     "at": "2026-12-31T19:03:32.024993+01:00"
   },
   "20270101-0900-post08::instagram": {
-    "status": "error",
-    "attempts": 3,
-    "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
-    "at": "2027-01-01T13:48:16.321585+01:00"
+    "status": "abandoned",
+    "post_id": null,
+    "error": "heure depassee de plus de 6:00:00",
+    "at": "2027-01-01T19:03:10.581090+01:00"
   }
 }
