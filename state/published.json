@@ -640,8 +640,8 @@
   },
   "20270102-0900-post19::instagram": {
     "status": "error",
-    "attempts": 1,
+    "attempts": 2,
     "error": "Meta a refuse : API access blocked. (code 200, sous-code 5258005)",
-    "at": "2027-01-02T09:03:09.846439+01:00"
+    "at": "2027-01-02T09:32:55.438902+01:00"
   }
 }
